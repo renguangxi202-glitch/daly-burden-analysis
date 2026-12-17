@@ -1,0 +1,8 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+
+# Raw API downloads are re-created by R/00_download_data.R
+data-raw/*.csv
